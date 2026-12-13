@@ -1,12 +1,20 @@
 # AURELIA · 노을 우편선
 
+**한국어** · [English](README.en.md)
+
 황동 비행선을 타고 열두 개의 하늘문을 지나 시계탑 항구에 한 통의 편지를 전하는 1인용 3D 비행 게임입니다. 바람꽃 정원의 풍차와 공중 도시에서 출발해 물안개 해협을 지나 수상 시장으로 내려갑니다.
 
 **[Windows x64 게임 받기](https://github.com/t9t9/Fantasy/releases/download/v1.0.0/Aurelia-Windows-x64.zip)** · [67초 플레이 영상](https://github.com/t9t9/Fantasy/releases/download/v1.0.0/Aurelia-preview.mp4) · [릴리스와 체크섬](https://github.com/t9t9/Fantasy/releases/tag/v1.0.0)
 
-| 바람꽃 정원에서 출발 | 수상 시장을 지나 항구로 |
-| --- | --- |
-| ![공중섬 사이의 첫 번째 하늘문](Media/Optimized/Aurelia-01.gif) | ![수상 시장 저공 비행](Media/Optimized/Aurelia-05.gif) |
+## 비행 장면
+
+| 01 · 바람꽃 정원에서 출발 | 02 · 열기구와 폭포 사이로 |
+| :---: | :---: |
+| ![공중섬 사이의 첫 하늘문](Media/Optimized/Aurelia-01.gif) | ![열기구 옆을 지나 폭포 위로 상승하는 비행선](Media/Optimized/Aurelia-02.gif) |
+| **03 · 공중 도시 상공** | **04 · 물안개 해협으로 하강** |
+| ![높은 곳에서 내려다본 공중 도시](Media/Optimized/Aurelia-03.gif) | ![해협을 향해 고도를 낮추는 비행선](Media/Optimized/Aurelia-04.gif) |
+| **05 · 수상 시장 저공 비행** | **06 · 시계탑 항구 도착** |
+| ![시장과 돛단배 사이를 지나는 비행선](Media/Optimized/Aurelia-05.gif) | ![시계탑을 향해 마지막 하늘문을 통과하는 비행선](Media/Optimized/Aurelia-06.gif) |
 
 ## 실행
 

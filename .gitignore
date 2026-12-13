@@ -11,7 +11,6 @@ USER.md
 SOUL.md
 Media/GIF/
 Media/Optimized/*
-!Media/Optimized/Aurelia-01.gif
-!Media/Optimized/Aurelia-05.gif
+!Media/Optimized/Aurelia-0[1-6].gif
 *.pcm
 .env*
