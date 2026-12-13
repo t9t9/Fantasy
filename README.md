@@ -6,6 +6,10 @@
 
 **[Windows x64 게임 받기](https://github.com/t9t9/Fantasy/releases/download/v1.0.0/Aurelia-Windows-x64.zip)** · [67초 플레이 영상](https://github.com/t9t9/Fantasy/releases/download/v1.0.0/Aurelia-preview.mp4) · [릴리스와 체크섬](https://github.com/t9t9/Fantasy/releases/tag/v1.0.0)
 
+**[브라우저에서 바로 플레이](https://t9t9.github.io/Fantasy/)** · [오프라인 HTML](https://github.com/t9t9/Fantasy/releases/download/web-v1.0.0/Aurelia.html) · [웹 게임과 소스 ZIP](https://github.com/t9t9/Fantasy/releases/download/web-v1.0.0/Aurelia-Web.zip) · [웹 조작법과 빌드](web/README.md)
+
+웹판은 Three.js와 GLSL로 장면을 그리고 WebAssembly로 C++ 모델 생성과 Rust 비행 시뮬레이션을 실행합니다. 그래픽 가속이 켜진 Chrome 또는 Edge에서 **F**로 자동 항해를 시작하세요. 직접 조종하려면 **Enter**를 누른 뒤 **W**로 출발합니다. 웹판의 고속 비행은 **B**, 사진 저장은 **K**입니다.
+
 ## 비행 장면
 
 | 01 · 바람꽃 정원에서 출발 | 02 · 열기구와 폭포 사이로 |

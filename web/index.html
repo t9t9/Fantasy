@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AURELIA · 노을 우편선</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<canvas id="world"></canvas>
+<main id="cover" hidden>
+  <div class="title">
+    <svg class="wings" viewBox="0 0 236 84" fill="none" stroke="currentColor">
+      <g id="wing" stroke-width="2"><path d="M79 35H16L7 29M78 43H29L21 38M79 51H42L36 47M82 59H56L51 56"/></g>
+      <use href="#wing" transform="translate(236 0) scale(-1 1)"/>
+      <circle cx="118" cy="42" r="35"/><circle cx="118" cy="42" r="29" stroke-width="1.5"/>
+      <path d="M118 0v12m0 60v12M76 42h12m60 0h12M90 14l7 7m42 42 7 7m0-56-7 7M97 63l-7 7M118 22l20 20-20 20-20-20Z"/>
+      <path fill="currentColor" d="M118 34l8 8-8 8-8-8Z"/>
+    </svg>
+    <h1>AURELIA</h1>
+    <h2>노을 우편선</h2>
+    <p>열두 개의 하늘문을 지나<br>시계탑 항구에 마지막 편지를 전하세요.</p>
+    <button class="primary" id="start">항로 출발<kbd>ENTER</kbd></button>
+    <div class="options"><button id="auto"><kbd>F</kbd>자동 항해</button><i></i><button id="free"><kbd>E</kbd>자유 비행</button></div>
+  </div>
+  <mark>SKY POST &nbsp; / &nbsp; 01</mark>
+</main>
+<section id="hud" hidden>
+  <div id="instruments">
+    <div><b id="section"></b><div id="route"><span id="stamps"></span><small id="count"></small></div></div>
+    <div id="dial"><strong id="timer"></strong><div id="pilot"></div></div>
+    <div id="meters"><strong id="speed"></strong> km/h <i></i> <strong id="alt"></strong> m<div id="change"></div></div>
+  </div>
+  <div id="target"></div><div id="notice"></div>
+  <nav id="bar"><button id="pause"><kbd>ESC</kbd>메뉴</button>
+  <span id="guide">W S　속도　　 A D　선회　　 Space　상승　　 Shift　하강</span>
+  <button id="autoToggle"></button></nav>
+  <div id="pad">
+    <div><button data-key="KeyA">◀</button><button data-key="KeyD">▶</button></div>
+    <div><button data-key="KeyS">제동</button><button data-key="KeyW">가속</button></div>
+    <div><button data-key="ShiftLeft">하강</button><button data-key="Space">상승</button></div>
+  </div>
+</section>
+<div id="modal" hidden>
+  <article>
+    <small>◆　 A U R E L I A　 /　 S K Y &nbsp; P O S T　 ◆</small>
+    <h3 id="heading"></h3>
+    <div id="stats"></div>
+    <div id="controls">
+      <div>가속 · 제동 <b>W / S</b></div><div>좌우 선회 <b>A / D</b></div>
+      <div>상승 · 하강 <b>Space / Shift</b></div><div>고속 비행 <b>B</b></div>
+      <div>자동 항해 <b>F</b></div><div>항로 복귀 <b>R</b></div>
+      <div>시점 전환 <b>C</b></div><div>계기판 <b>H</b></div>
+      <div>둘러보기 <b>드래그</b></div><div>거리 조절 <b>휠</b></div>
+      <div>사진 저장 <b>K</b></div><div>프레임 표시 <b>F3</b></div>
+    </div>
+    <button class="primary" id="resume"></button>
+    <div class="options"><button id="restart"><kbd>ENTER</kbd>다시 시작</button><i></i><button id="home"><kbd>Q</kbd>첫 화면</button></div>
+  </article>
+</div>
+<footer id="settings" hidden>
+  <button id="expand" title="전체 화면" aria-label="전체 화면"><svg width="18" height="18" viewBox="0 0 20 20" stroke="currentColor" fill="none" stroke-width="1.6"><path d="M2 8V2H8M12 2H18V8M18 12V18H12M8 18H2V12"/></svg></button>
+  <button id="mute"></button>
+  <button id="quality"></button>
+</footer>
+<div id="fps"></div>
+<div id="loading"><h1>AURELIA</h1><div class="loader"></div><p id="status">하늘길을 준비하고 있습니다</p></div>
+<script>/*GAME*/</script>
+</body></html>

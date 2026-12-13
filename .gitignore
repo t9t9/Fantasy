@@ -14,3 +14,4 @@ Media/Optimized/*
 !Media/Optimized/Aurelia-0[1-6].gif
 *.pcm
 .env*
+web/node_modules/

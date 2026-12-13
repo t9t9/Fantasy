@@ -6,6 +6,10 @@ Pilot a brass airship through twelve sky gates to deliver a letter to Clocktower
 
 **[Download for Windows x64](https://github.com/t9t9/Fantasy/releases/download/v1.0.0/Aurelia-Windows-x64.zip)** · [Watch the 67-second flight](https://github.com/t9t9/Fantasy/releases/download/v1.0.0/Aurelia-preview.mp4) · [Release and checksums](https://github.com/t9t9/Fantasy/releases/tag/v1.0.0)
 
+**[Play in your browser](https://t9t9.github.io/Fantasy/)** · [Offline HTML](https://github.com/t9t9/Fantasy/releases/download/web-v1.0.0/Aurelia.html) · [Web game and source ZIP](https://github.com/t9t9/Fantasy/releases/download/web-v1.0.0/Aurelia-Web.zip) · [Web controls and build guide](web/README.md)
+
+The web edition uses Three.js and GLSL for rendering, with the C++ world generator and Rust flight simulation running in WebAssembly. Open it in hardware-accelerated Chrome or Edge. Press **F** for autopilot or **Enter** then **W** to fly manually. Use **B** to boost and **K** to save a photo. The in-game interface is in Korean.
+
 ## Flight highlights
 
 | 01 · Leaving Windflower Garden | 02 · Balloons and waterfalls |
