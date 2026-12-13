@@ -1,0 +1,17 @@
+.tools/
+build/
+dist/
+*.zip
+*.png
+*.mp4
+*.log
+MEMORY.md
+memory/
+USER.md
+SOUL.md
+Media/GIF/
+Media/Optimized/*
+!Media/Optimized/Aurelia-01.gif
+!Media/Optimized/Aurelia-05.gif
+*.pcm
+.env*
